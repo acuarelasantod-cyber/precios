@@ -1,0 +1,779 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body{
+	background:  #ffe65d;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.wrap{
+	max-width: 1100px;
+	width: 90%;
+	margin: auto;
+}
+
+.wrap > h1{
+	color: #494B4D;
+	font-weight: 400px;
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	margin: 15px 0px;
+}
+
+.wrap > h1:after{
+	content: '';
+	width: 100%;
+	height: 1px;
+	background: rgb(255, 255, 255);
+	margin: 20px 0;
+}
+
+#sfchg1m3tld38mysr255dl3hxshgmsbmble{
+    
+    visibility:hidden
+        ;
+    
+}
+
+  #logo{
+
+    padding-left: 0%;
+    margin: 20px auto;
+  }
+
+.store-wrapper{
+	display: flex;
+	flex-wrap: wrap;
+}
+.category_list{
+	display:block;
+	flex-direction: column;
+	width: 50%;
+    margin-left: -55px;
+    
+}
+
+.category_list .category_item{
+	display:inline-block;
+	width: 35%;
+	padding: 10px 0;
+    margin-right: 10px;
+	margin-bottom: 10px;
+	background: #E84C3D;
+	text-align: center;
+	text-decoration: none;
+	color: #fff;
+}
+
+.category_list .ct_item-active{
+	background: #2D3E50;
+}
+
+/* PRODUCTOS ============*/
+
+
+.products-list{
+	width:62%;
+	display: flex;
+	flex-wrap: wrap;
+    position: absolute;
+    margin-left: 355px;
+    
+}
+
+.lazyLoad {
+    width: 100%;
+    opacity: 0;
+}
+
+.visible {
+    transition: opacity 1000ms ease;
+    opacity: 1;
+}
+
+.products-list .product-item{
+	width: 22%;
+	margin-left: 2%;
+	margin-bottom: 2%;
+	box-shadow: 0px 0px 6px 0px rgba(0,0,0,0.22);
+    position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	align-self: flex-start;
+
+	transition: all .4s;
+
+}
+
+
+.products-list .product-item p.detalle{
+    
+    font-family: sans-serif;
+    font-size: 12px;
+    background: white;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    margin-top: -4px;
+    
+}
+
+  .products-list .product-item  div.stock {
+   border-style: double;
+    position: absolute; 
+    left: -12px; 
+    top: 12px; 
+    z-index: 1; 
+      background-color: red; color: white;
+     -moz-transform: rotate(-30deg);
+     -o-transform: rotate(-30deg);
+     -webkit-transform: rotate(-30deg);
+     transform: rotate(-30deg);
+}
+
+
+  .products-list .product-item  div.nuevo {
+   border-style: double;
+      border-color: white;
+    position: absolute; 
+    left: -12px; 
+    top: 12px; 
+    z-index: 1; 
+      background-color: green; color: white;
+     -moz-transform: rotate(-30deg);
+     -o-transform: rotate(-30deg);
+     -webkit-transform: rotate(-30deg);
+     transform: rotate(-30deg);
+}
+
+
+.products-list .product-item  img{
+	width: 100%;
+}
+
+
+.products-list .product-item  p.nombre{
+	display: block;
+	width: 100%;
+	padding: 8px 0;
+	background: #2D3E50;
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+    font-size: 15px;
+}
+
+
+.container-1{
+  width: 68%;
+  vertical-align: middle;
+  white-space: nowrap;
+  position: relative;
+}
+
+
+.container-1 input#search{
+    
+    display: flex;
+	flex-wrap: wrap;
+    position: absolute;
+  width: 100%;
+  height: 30px;
+  background: #ffffff;
+  border: none;
+  font-size: 10pt;
+  float: left;
+  color: #000000 ;
+  padding-left: 45px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+ 
+   
+    -webkit-transition: background .55s ease;
+  -moz-transition: background .55s ease;
+  -ms-transition: background .55s ease;
+  -o-transition: background .55s ease;
+  transition: background .55s ease;
+}
+
+.container-1 input#search::-webkit-input-placeholder {
+   color: #9b9b9b;
+}
+ 
+.container-1 input#search:-moz-placeholder { /* Firefox 18- */
+   color: #9b9b9b;  
+}
+ 
+.container-1 input#search::-moz-placeholder {  /* Firefox 19+ */
+   color: #9b9b9b;  
+}
+ 
+.container-1 input#search:-ms-input-placeholder {  
+   color: #9b9b9b;  
+}
+
+.container-1 .icon{
+  position: absolute;
+  top: 50%;
+  margin-left: 13px;
+  margin-top: 3px;
+  z-index: 1;
+  color: #9b9b9b;
+}
+
+.container-1 input#search:hover, .container-1 input#search:focus, .container-1 input#search:active{
+    outline:none;
+    background: #ffffff;
+  }
+ 
+
+
+.box{
+    justify-content: center;
+      display: inline-block;
+    position: relative;
+    margin: 10px;
+  width: 100%;
+  height: 50px;
+    
+}
+
+                                    /* RESPONSIVE */
+
+
+            
+
+                                    @media screen and (max-width: 1100px){
+                                        
+                                        .products-list{
+                                        width:100%;
+                                        display: flex;
+                                        flex-wrap: wrap;
+                                        position: relative;
+                                        margin-left: 20px;
+
+                                    }
+
+                                        
+                                        .products-list .product-item{
+                                            width:22%;
+                                            
+                                        }
+
+                                           .category_list{
+                                        display:inline-block;
+                                        flex-direction: row;
+                                        width: 100%;
+                                        margin-bottom: auto;
+                                        margin-left: auto;
+
+                                        }
+
+                                        .category_list .category_item{
+                                        display:inline-block;
+                                        width: 46.5%;
+                                        margin-left:  13px;
+
+                                    }
+                                        
+                                        .box{
+                                        margin: 5px auto;
+                                         width: 120%;
+                                        padding-left: 100px;
+
+                                        }
+                                        
+                                        
+
+                                    }
+
+
+                                    @media screen and (max-width: 900px){
+                                        .category_list,
+                                        .products-list{
+                                            width: 100%;
+                                        }
+
+                                       .category_list{
+                                        display:inline-block;
+                                        flex-direction: row;
+                                        width: 100%;
+
+                                        }
+
+                                        .category_list .category_item{
+                                            width: 45%;
+                                        }
+                                        
+                                        .products-list{
+                                            
+                                            margin-left: 40px;
+                                            
+                                        }
+                                        
+                                        .products-list .product-item{
+                                            width:  26%;
+                                                                                    
+                                        }
+
+                                                .products-list .product-item:nth-child(1){
+                                            margin-left: 5%;
+                                            
+                                        }
+                                      .products-list .product-item:nth-child(3n+1){
+                                            margin-left: 2%;
+                                            margin-right: 2%;
+                                        }
+                                        
+                                        .products-list .product-item:nth-child(n+2){
+                                            margin-left: 2%;
+                                            margin-right: 2%;
+                                        }
+                                       
+                                        .box{
+                                             display: inline-block;
+                                         width: 120%;
+                                        padding-left: 80px;
+
+                                        }
+
+                                    }
+
+                 
+
+                                    @media screen and (max-width: 700px){
+                                           .category_list{
+                                        display:inline-block;
+                                        flex-direction: row;
+                                        width: 100%;
+
+                                        }
+                                        
+                                        .box{
+                                          display: inline-block;
+                                     margin-left: -30px;
+                                    margin-top: 5px ;
+                                      width: 123%;
+                                      height: 50px;
+
+                                        }
+                                        
+                                        .category_list .category_item{
+                                            width: 43%;
+                                            margin-bottom: 10px;
+                                        }
+                                        
+                                        .products-list{
+                                            
+                                            margin-left: -10px;
+                                        }
+
+                                        .products-list .product-item{
+                                            width: 29%;
+                                        }
+
+                                      .products-list .product-item:nth-child(1){
+                                            margin-left: 5%;
+                                            
+                                        }
+                                      .products-list .product-item:nth-child(3n+1){
+                                            margin-left: 2%;
+                                            margin-right: 2%;
+                                        }
+                                        
+                                        .products-list .product-item:nth-child(n+2){
+                                            margin-left: 2%;
+                                            margin-right: 2%;
+                                        }
+                                    
+                                    }
+
+                                    @media screen and (max-width: 600px){
+
+                                        .category_list{
+                                        display:contents;
+                                        flex-direction: row;
+                                        width: 100%;
+
+                                        }
+                                        
+                                        .category_list{
+                                        display: inline-block;
+
+                                        }
+
+                                    .category_list .category_item{
+
+                                        width: 44%;
+                                    }
+
+                                           .box{
+                                         display: inline-block;
+                                     margin-left: -30px;
+                                    margin-top: 5px ;
+                                      width: 127%;
+                                      height: 50px;
+
+                                        }
+
+                                     /*.category_list .category_item:first-child{
+
+                                        width: 95%;
+                                        margin-left: 11px;
+                                        margin-bottom: 10px;
+                                        background: #E84C3D;
+                                        text-align: center;
+                                        text-decoration: none;
+                                        color: #fff;
+                                    }*/
+                                        .category_list .ct_item-active{
+                                        background: #2D3E50;
+                                    }
+
+                                                                             
+                                        .products-list{
+                                            
+                                            margin-left: 30px;
+                                        }
+
+                                        .products-list .product-item{
+                                            width: 41%;
+                                        }
+
+                                        
+                                      .products-list .product-item:nth-child(2n){
+                                            margin-left: 4%;
+                                        }
+
+
+                                        #logo{
+
+                                        padding-left: 0%;
+                                            margin:20px 15px;
+                                    }
+
+
+
+                                    }
+
+                                    @media screen and ( max-width: 500px){
+                                        
+                                                          
+
+                                        .products-list{
+                                            
+                                            width: 100%;
+                                            margin-left: 15px;
+                                        }
+                                               
+                                        .category_list{
+                                        display: inline-block;
+
+                                            
+                                        }
+                                           .category_list .category_item{
+                                        margin-left: 3px;
+                                        width: 46%;
+                                    }
+                                        
+                                        .products-list{
+                                             margin-left: 0%;
+                                            
+                                        }
+                                        
+                                        .products-list .product-item{
+                                          width: 44%;
+  
+                                            
+                                        }
+                                        
+                                      .products-list .product-item:nth-child(2n){
+                                            margin-left: 2%;
+                                        }
+
+                                     .box{
+                                    display: inline-block;
+                                     margin-left: -30px;
+                                    margin-top: 5px ;
+                                      width: 127%;
+                                      height: 50px;
+                                    
+                                    }
+                                        
+                                          #logo{
+
+                                        padding-left: 0%;
+                                            margin:20px 25px;
+                                    }
+                                        
+                               
+
+                                    }
+
+                                        @media screen and (max-width: 479px){
+                                            .category_list .category_item{
+                                            width: 42%;
+                                                
+                                        }
+                                            
+                                            .box{
+                                     margin-left: -45px;
+                                 
+                                    
+                                    }
+                                            
+                                            .category_list{
+                                                
+                                            margin-left: 25px;
+                                            }
+                                            .products-list{
+                                            
+                                            margin-left: 10px;
+                                        }
+
+                                        }
+
+
+
+.pagination{
+  
+  padding:20px;
+ padding-left: 457px;
+margin-top: -20px;
+  
+   display: inline-flex;
+-webkit-user-select: none;
+-moz-user-select: none;
+-ms-user-select: none;
+  }
+
+&,
+  *{
+    user-select: none;
+  }
+
+.page{
+    display:inline-block;
+    padding:0 10px;
+    user-select:auto;
+    text-shadow: none;
+    width: 40px;
+	padding: 5px 10px;
+    margin-left: 10px;
+	background: #E84C3D;
+	text-align: center;
+	text-decoration: none;
+	color: #fff;
+    cursor: pointer;
+
+}
+    .disabled{
+      opacity:.3;
+      pointer-events: none;
+    cursor:not-allowed;
+    }
+    .current{
+      background:#2D3E50;
+    }
+
+.pagination .nav.prev{
+
+    cursor: pointer;
+width: 40px;
+	padding: 5px 10px;
+    margin-left: 10px;
+	background: #E84C3D;
+	text-align: center;
+	text-decoration: none;
+	color: #fff;
+    
+}
+
+
+.pagination .nav.next{
+    
+    cursor: pointer;
+    width: 40px;
+	padding: 5px 10px;
+    margin-left: 10px;
+	background: #E84C3D;
+	text-align: center;
+	text-decoration: none;
+	color: #fff;
+    
+}
+
+
+.wrapper {
+  margin: 50px auto;
+  width: 280px;
+  height: 370px;
+  background: white;
+  border-radius: 10px;
+  -webkit-box-shadow: 0px 0px 8px rgba(0,0,0,0.3);
+  -moz-box-shadow:    0px 0px 8px rgba(0,0,0,0.3);
+  box-shadow:         0px 0px 8px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 90;
+}
+
+.ribbon-wrapper-red {
+  width: 85px;
+  height: 88px;
+  overflow: hidden;
+  position: absolute;
+  top: -3px;
+  right: -3px;
+}
+.ribbon-wrapper-blue {
+  width: 85px;
+  height: 88px;
+  overflow: hidden;
+  position: absolute;
+  top: -3px;
+  right: -3px;
+}
+.ribbon-wrapper-green {
+  width: 85px;
+  height: 88px;
+  overflow: hidden;
+  position: absolute;
+  top: -3px;
+  left: -3px;
+}
+
+.ribbon-red {
+    font: bold 12px Sans-Serif;
+    color: #fff;
+    text-align: center;
+    text-shadow: rgba(255,255,255,0.5) 0px 1px 0px;
+    -webkit-transform: rotate(45deg);
+    -moz-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    -o-transform: rotate(45deg);
+    position: relative;
+    padding: 7px 0;
+    left: -5px;
+    top: 15px;
+    width: 120px;
+    background-color: #ea181e;
+    background-image: -webkit-gradient(linear, left top, left bottom, from(#ea181e), to(#b90005));
+    background-image: -webkit-linear-gradient(top, #ea181e, #b90005);
+    background-image: -moz-linear-gradient(top, #BFDC7A, #8EBF45);
+    background-image: -ms-linear-gradient(top, #BFDC7A, #8EBF45);
+    background-image: -o-linear-gradient(top, #BFDC7A, #8EBF45);
+    color: #fff;
+    -webkit-box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+    -moz-box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+    box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+}
+
+.ribbon-green {
+    font: bold 11px Sans-Serif;
+    color: #fff;
+    text-align: center;
+    text-shadow: rgba(255,255,255,0.5) 0px 1px 0px;
+    -webkit-transform: rotate(-45deg);
+    -moz-transform: rotate(-45deg);
+    -ms-transform: rotate(-45deg);
+    -o-transform: rotate(-45deg);
+    position: relative;
+    padding: 7px 0;
+    left: -29px;
+    top: 15px;
+    width: 120px;
+    background-color: #8dc735;
+    background-image: -webkit-gradient(linear, left top, left bottom, from(#8dc735), to(#649a12));
+    background-image: -webkit-linear-gradient(top, #8dc735, #649a12);
+    background-image: -moz-linear-gradient(top, #BFDC7A, #8EBF45);
+    background-image: -ms-linear-gradient(top, #BFDC7A, #8EBF45);
+    background-image: -o-linear-gradient(top, #BFDC7A, #8EBF45);
+    color: #fff;
+    -webkit-box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+    -moz-box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+    box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+}
+
+.ribbon-blue {
+    font: bold 12px Sans-Serif;
+    color: #fff;
+    text-align: center;
+    text-shadow: rgba(255,255,255,0.5) 0px 1px 0px;
+    -webkit-transform: rotate(45deg);
+    -moz-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    -o-transform: rotate(45deg);
+    position: relative;
+    padding: 7px 0;
+    left: -5px;
+    top: 15px;
+    width: 120px;
+    	background: linear-gradient(0deg, #069 0%, #09c 99%);
+   
+    color: #fff;
+    -webkit-box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+    -moz-box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+    box-shadow: 0px 0px 3px rgba(0,0,0,0.3);
+}
+
+.ribbon-red:before,
+.ribbon-red:after{
+  content: "";
+  border-top: 3px solid #b90005;   
+  border-left: 3px solid transparent;
+  border-right: 3px solid transparent;
+  position:absolute;
+  bottom: -3px;
+}
+.ribbon-blue:before,
+.ribbon-blue:after{
+  content: "";
+  border-top: 3px solid #069;   
+  border-left: 3px solid transparent;
+  border-right: 3px solid transparent;
+  position:absolute;
+  bottom: -3px;
+}
+
+.ribbon-green:after,
+.ribbon-green:after{
+  content: "";
+  border-top: 3px solid #6e8900;   
+  border-left: 3px solid transparent;
+  border-right: 3px solid transparent;
+  position:absolute;
+  bottom: -3px;
+}
+
+.ribbon-red:before{
+  left: 0;
+}
+.ribbon-green:before{
+  right: 0;
+}
+.ribbon-blue:before{
+  right: 0;
+}
+
+.ribbon-red:after{
+  right: 0;
+}
+.ribbon-green:after{
+  left: 0;
+}
+
+.ribbon-blue:after{
+  left: 0;
+}
+
+
+
+
+
+

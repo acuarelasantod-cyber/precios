@@ -1,0 +1,231 @@
+/*//////////////////////////////////////////////////////////
+   FORMULARIO
+//////////////////////////////////////////////////////////*/
+
+
+#form2{
+    width:40%;
+    padding:30px;
+    border-radius:10px;
+    margin:20px auto;
+    background-color:#CDC3C1;
+}
+
+
+/* =========================================================
+   LABELS
+   ========================================================= */
+
+/*
+   Los labels generales mantienen el estilo original,
+   pero quitamos el height y margin excesivos.
+*/
+
+#form2 label{
+    width:100%;
+    vertical-align:middle;
+    font-weight:bold;
+    font-size:medium;
+    position:relative;
+    text-align:center;
+
+    display:block;
+
+    height:auto;
+
+    margin:0 0 5px 0;
+    padding:0;
+
+    line-height:1.1;
+}
+
+
+/* =========================================================
+   DATOS DEL ARTÍCULO
+   ========================================================= */
+
+/*
+   Estos son los 5 labels:
+   código
+   nombre
+   crédito
+   débito/bill
+   efectivo
+*/
+
+#form2 .datos-articulo{
+    width:100%;
+    text-align:center;
+
+    margin:0;
+    padding:0;
+}
+
+
+#form2 .datos-articulo label{
+    display:block;
+
+    width:100%;
+
+    height:auto;
+    min-height:0;
+
+    margin:0 0 5px 0;
+    padding:0;
+
+    line-height:1.1;
+}
+
+
+/* =========================================================
+   BOTÓN CONSULTAR
+   ========================================================= */
+
+#form2 input[type="submit"]{
+    width:100%;
+    padding:8px 16px;
+
+    border:1px solid #0eb5ed;
+    border-radius:5px;
+
+    display:block;
+
+    color:#fff;
+    background-color:#0eb5ed;
+}
+
+
+#form2 input[type="submit"]:hover{
+    cursor:pointer;
+}
+
+
+/* =========================================================
+   BUSCADOR
+   ========================================================= */
+
+.container-1{
+    width:100%;
+
+    vertical-align:middle;
+
+    white-space:nowrap;
+
+    position:relative;
+}
+
+
+.box{
+    margin-left:0px;
+
+    width:100%;
+
+    height:50px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+
+@media screen and (max-width:1100px){
+
+    .box{
+        width:100%;
+        padding-left:0px;
+    }
+
+
+    #form2{
+        width:80%;
+        padding:30px;
+
+        border-radius:10px;
+
+        margin:20px auto;
+
+        background-color:#CDC3C1;
+    }
+
+}
+
+
+/* =========================================================
+   900px
+   ========================================================= */
+
+@media screen and (max-width:900px){
+
+    .box{
+        display:inline-block;
+
+        padding-left:0px;
+    }
+
+}
+
+
+/* =========================================================
+   700px
+   ========================================================= */
+
+@media screen and (max-width:700px){
+
+    .box{
+        display:inline-block;
+
+        margin-top:5px;
+
+        height:50px;
+    }
+
+}
+
+
+/* =========================================================
+   600px
+   ========================================================= */
+
+@media screen and (max-width:600px){
+
+    .box{
+        display:inline-block;
+
+        margin-top:5px;
+
+        height:50px;
+    }
+
+
+    #logo{
+        padding-left:0%;
+
+        margin:20px 15px;
+    }
+
+}
+
+
+/* =========================================================
+   500px
+   ========================================================= */
+
+@media screen and (max-width:500px){
+
+    .box{
+        display:inline-block;
+
+        margin-top:5px;
+
+        height:50px;
+    }
+
+
+    #logo{
+        padding-left:0%;
+
+        margin:20px 25px;
+    }
+
+}
